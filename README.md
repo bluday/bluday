@@ -1,5 +1,5 @@
-Computer nerd and skateboarder. Began coding at age 14 using _**C#**_.
+Computer nerd and skateboarder. I started coding at 14 in _**C#**_ and never stopped.
 
-I like to desktop apps for _**Windows**_ using C#. I also like to tinker with _**Linux**_ and to code and script in other languages.
+I build Windows desktop apps in _**C#**_, with _**WinUI 3**_ these days. I also tinker with _**Linux**_ and other languages.
 
 <!-- https://www.youtube.com/watch?v=Ur11mO0XTos -->
